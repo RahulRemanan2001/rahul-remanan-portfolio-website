@@ -304,7 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ==========================================
-     11. Contact Form Submission (Direct Email Delivery)
+     11. Contact Form Submission (Formspree)
      ========================================== */
   const contactForm = document.getElementById('portfolioContactForm');
   const contactStatus = document.getElementById('contactFormStatus');
@@ -331,6 +331,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (contactForm) {
     contactForm.addEventListener('submit', async (e) => {
+      // Allow native Formspree POST when opened directly via file://
+      if (window.location.protocol === 'file:') {
+        return;
+      }
+
       e.preventDefault();
       clearFormStatus();
 
@@ -338,19 +343,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = document.getElementById('senderEmail').value.trim();
       const subject = document.getElementById('senderSubject').value.trim();
       const message = document.getElementById('senderMessage').value.trim();
+      const endpoint = contactForm.getAttribute('action') || 'https://formspree.io/f/mkjboeye';
 
       const mailtoUrl = `mailto:rahulremanan246@gmail.com?subject=${encodeURIComponent(subject || 'DevOps / Python Project Inquiry')}&body=${encodeURIComponent(`Hi Rahul,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
-
-      if (window.location.protocol === 'file:') {
-        setFormStatus(
-          'error',
-          'Direct web delivery requires HTTP/HTTPS hosting.',
-          mailtoUrl
-        );
-        showToast('Opening your email client...');
-        window.location.href = mailtoUrl;
-        return;
-      }
 
       if (contactSubmitBtn) {
         contactSubmitBtn.disabled = true;
@@ -358,34 +353,27 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       try {
-        const response = await fetch('https://formsubmit.co/ajax/rahulremanan246@gmail.com', {
+        const response = await fetch(endpoint, {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             'Accept': 'application/json'
           },
-          body: JSON.stringify({
-            name: name,
-            email: email,
-            _replyto: email,
-            subject: subject,
-            _subject: `Portfolio Inquiry: ${subject}`,
-            message: message,
-            _template: 'table',
-            _captcha: 'false'
-          })
+          body: new FormData(contactForm)
         });
 
         const result = await response.json().catch(() => ({}));
-        if (!response.ok || result.success === 'false' || result.success === false) {
-          throw new Error(result.message || 'Unable to send message right now.');
+        if (!response.ok) {
+          const errMsg = Array.isArray(result.errors)
+            ? result.errors.map(item => item.message).filter(Boolean).join(', ')
+            : result.error;
+          throw new Error(errMsg || 'Unable to send message right now.');
         }
 
         setFormStatus(
           'success',
-          'Message sent successfully to rahulremanan246@gmail.com! Thank you for reaching out.'
+          'Message sent successfully! Thank you for reaching out.'
         );
-        showToast('Message sent to rahulremanan246@gmail.com!');
+        showToast('Message sent successfully!');
         contactForm.reset();
 
         setTimeout(() => {

@@ -293,8 +293,17 @@
         <div class="ptable-cats" id="ptableCats" role="group" aria-label="Filter by group"></div>
 
         <!-- Periodic Table Lattice Grid -->
-        <div class="ptable-wrap">
+        <div class="ptable-wrap" id="ptableWrap">
           <div class="ptable" id="ptableContainer"></div>
+          <div class="ptable-fade-overlay d-lg-none" aria-hidden="true"></div>
+        </div>
+
+        <!-- Mobile & Tablet Expand/Collapse Control (Hidden on Desktop) -->
+        <div class="ptable-expand-bar d-flex justify-content-center d-lg-none">
+          <button type="button" class="btn btn-secondary btn-sm ptable-expand-btn" id="ptableExpandBtn" aria-expanded="false" aria-controls="ptableWrap">
+            <span class="ptable-expand-label">Expand Full Stack Table (19 Elements)</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
         </div>
 
         <!-- Dynamic Element Detail Drawer -->
@@ -1306,7 +1315,7 @@
       <h3 class="modal-title">Get in Touch with Rahul</h3>
       <p class="modal-subtitle">Have an opportunity, cloud project, or question? Send a note directly to my inbox.</p>
 
-      <form id="portfolioContactForm">
+      <form id="portfolioContactForm" action="https://formspree.io/f/mkjboeye" method="POST">
         <div class="form-group">
           <label class="form-label" for="senderName">Your Name</label>
           <input type="text" id="senderName" name="name" class="form-control" placeholder="e.g. Alex Johnson" required>
@@ -1319,7 +1328,7 @@
 
         <div class="form-group">
           <label class="form-label" for="senderSubject">Subject</label>
-          <input type="text" id="senderSubject" name="subject" class="form-control" placeholder="e.g. DevOps Engineer Opportunity / Project Inquiry" required>
+          <input type="text" id="senderSubject" name="subject" class="form-control" placeholder="e.g. DevOps Engineer Opportunity / Project Inquiry">
         </div>
 
         <div class="form-group">

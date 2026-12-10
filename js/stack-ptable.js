@@ -498,6 +498,11 @@
       const isDimmed = selectedCategory >= 0 && selectedCategory !== gIdx;
       col.classList.toggle('dim', isDimmed);
     });
+
+    const ptableWrap = document.getElementById('ptableWrap');
+    if (ptableWrap) {
+      ptableWrap.classList.toggle('filtered', selectedCategory >= 0);
+    }
   }
 
   function renderElementDetail(el) {
@@ -585,7 +590,11 @@
           if (gridEl) {
             document.querySelectorAll('.ptable .el').forEach(b => b.classList.remove('picked'));
             gridEl.classList.add('picked');
-            gridEl.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            const ptableWrap = document.getElementById('ptableWrap');
+            const isMobileOrTablet = window.innerWidth < 992;
+            if (!isMobileOrTablet || (ptableWrap && ptableWrap.classList.contains('expanded'))) {
+              gridEl.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            }
           }
           renderElementDetail(found);
           if (window.portfolioBgField && window.portfolioBgField.pulse) {
@@ -631,8 +640,44 @@
     });
   }
 
+  // Mobile & Tablet Expand/Collapse Toggle for Periodic Table
+  function setupPtableExpand() {
+    const ptableWrap = document.getElementById('ptableWrap');
+    const expandBtn = document.getElementById('ptableExpandBtn');
+    if (!ptableWrap || !expandBtn) return;
+
+    let isExpanded = false;
+    const labelEl = expandBtn.querySelector('.ptable-expand-label');
+    const iconEl = expandBtn.querySelector('i');
+
+    function syncExpandState() {
+      ptableWrap.classList.toggle('expanded', isExpanded);
+      expandBtn.setAttribute('aria-expanded', String(isExpanded));
+      if (labelEl) {
+        labelEl.textContent = isExpanded
+          ? 'Collapse Stack Table'
+          : `Expand Full Stack Table (${allElements.length} Elements)`;
+      }
+      if (iconEl) {
+        iconEl.classList.toggle('fa-chevron-down', !isExpanded);
+        iconEl.classList.toggle('fa-chevron-up', isExpanded);
+      }
+    }
+
+    syncExpandState();
+
+    expandBtn.addEventListener('click', () => {
+      isExpanded = !isExpanded;
+      syncExpandState();
+      if (!isExpanded) {
+        ptableWrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     renderPeriodicTable();
     setupViewSwitcher();
+    setupPtableExpand();
   });
 })();
