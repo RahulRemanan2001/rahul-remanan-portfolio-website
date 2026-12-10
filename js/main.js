@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 768 && navLinks && navLinks.classList.contains('open')) {
+    if (window.innerWidth >= 992 && navLinks && navLinks.classList.contains('open')) {
       closeMobileNav();
     }
   });
