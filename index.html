@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Remanan — AWS DevOps Engineer &amp; Python Developer</title>
+  <meta name="description" content="Portfolio of Rahul Remanan — AWS DevOps Engineer and Python Developer specializing in cloud automation, Kubernetes, Docker, Terraform, CI/CD pipelines, and web systems.">
+  <meta name="keywords" content="Rahul Remanan, DevOps Engineer, AWS Cloud, Python, Terraform, Kubernetes, Docker, Jenkins, Prometheus, Grafana, Django, Kerala, India">
+  <meta name="author" content="Rahul T Remanan">
+
+  <!-- Inline SVG Favicon (Prevents S3 /favicon.ico 404) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e90419'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3ERR%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Caveat (Script), JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Indicator (Varun Sood Style) -->
+  <div class="scroll-progress-line" id="scrollProg" aria-hidden="true"></div>
+
+  <!-- Interactive Background Animation (Varun Sood Style Dynamic Grid Canvas) -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       Header / Navigation Bar
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      
+      <!-- Brand Logo with Red Monogram -->
+      <a href="#home" class="nav-brand">
+        <div class="brand-monogram">RR</div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">Rahul Remanan</span>
+          <span class="brand-role">DevOps Engineer</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links with Red Active Bar -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="assets/Rahul_T_Remanan_CV.pdf" download="Rahul_T_Remanan_CV.pdf" class="btn btn-secondary btn-sm mobile-only-cta">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm mobile-only-cta open-contact-modal">
+          Hire Me <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <a href="assets/Rahul_T_Remanan_CV.pdf" download="Rahul_T_Remanan_CV.pdf" class="btn btn-primary btn-sm btn-header-hire">
+          Download CV <i class="fa-solid fa-download"></i>
+        </a>
+        <button type="button" class="nav-toggle-btn" id="navToggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Backdrop Overlay -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+
+  <!-- ==========================================================================
+       Hero Section (Red Geometric Background & DevOps Command Center)
+       ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid">
+      
+      <!-- Hero Left: Content -->
+      <div class="hero-content reveal-on-scroll">
+        <div class="hero-greeting">
+          <span>HELLO, I'M</span>
+        </div>
+
+        <h1 class="hero-title">
+          Rahul <span class="highlight-red">Remanan</span>
+        </h1>
+
+        <div class="hero-subtitle-role">
+          DevOps <span>Engineer</span>
+        </div>
+
+        <p class="hero-description">
+          Results-driven DevOps Engineer with a strong Python foundation, specializing in AWS Cloud architecture, CI/CD automation with Jenkins, container orchestration with Kubernetes &amp; Docker, and Infrastructure as Code with Terraform &amp; Ansible.
+        </p>
+
+        <!-- CTA Buttons (Vibrant Red Pill & Clean Outline Pill) -->
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">
+            View My Work <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button type="button" class="btn btn-secondary open-contact-modal">
+            Hire Me <i class="fa-regular fa-envelope"></i>
+          </button>
+        </div>
+
+        <!-- Social Icons Row (Minimalist Circular Badges) -->
+        <div class="hero-social-row">
+          <a href="https://github.com/RahulRemanan2001" target="_blank" rel="noopener noreferrer" class="social-circle-link" title="GitHub Profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/rahul-t-remanan-26705835a/" target="_blank" rel="noopener noreferrer" class="social-circle-link" title="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:rahulremanan246@gmail.com" class="social-circle-link" title="Send Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+          <a href="tel:+918089893014" class="social-circle-link" title="Call Phone">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Right: Geometric Artwork & AWS DevOps Command Center -->
+      <div class="hero-visual-wrapper reveal-on-scroll">
+        
+        <!-- Soft Gray Backdrop Blob -->
+        <div class="hero-gray-blob"></div>
+
+        <!-- Bold Tilted Red Shield / Polygon (Exact Match to Reference Style) -->
+        <div class="hero-red-polygon"></div>
+
+        <!-- Cursive Handwritten Annotation (Top Right) -->
+        <div class="hero-script-annotation">
+          <span class="script-text">Architecting Better<br>Cloud Systems</span>
+          <svg viewBox="0 0 45 45">
+            <path d="M 10 5 Q 30 15 35 32" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M 28 32 L 35 32 L 34 25" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <!-- Floating Telemetry Badge: Top Left -->
+        <div class="floating-badge badge-top">
+          <div class="floating-icon-box">
+            <i class="fa-brands fa-aws"></i>
+          </div>
+          <div class="floating-text-box">
+            <h5>AWS CloudWatch: Active</h5>
+            <p><span class="pulse-dot green"></span> 99.9% Cloud Uptime</p>
+          </div>
+        </div>
+
+        <!-- Central DevOps Terminal (Dark Theme Command Center) -->
+        <div class="terminal-card spotlight-card">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="terminal-title">
+              <i class="fa-solid fa-terminal" style="color: #ff6b7a;"></i> rahul@aws-cloud-node: ~
+            </div>
+            <div class="terminal-status-badge">
+              <span class="pulse-dot"></span> Live CI/CD
+            </div>
+          </div>
+
+          <div class="terminal-body">
+            <p><span class="code-comment"># devops_engineer.py</span></p>
+            <p><span class="code-keyword">class</span> <span class="code-property">DevOpsEngineer</span><span class="code-bracket">:</span></p>
+            <p style="padding-left: 18px;">
+              <span class="code-var">name</span> <span class="code-op">=</span> <span class="code-string">"Rahul T Remanan"</span><br>
+              <span class="code-var">role</span> <span class="code-op">=</span> <span class="code-string">"AWS DevOps &amp; Python Engineer"</span><br>
+              <span class="code-var">aws_cloud</span> <span class="code-op">=</span> <span class="code-bracket">[</span><span class="code-string">"EC2"</span><span class="code-bracket">,</span> <span class="code-string">"S3"</span><span class="code-bracket">,</span> <span class="code-string">"VPC"</span><span class="code-bracket">,</span> <span class="code-string">"ECR"</span><span class="code-bracket">,</span> <span class="code-string">"RDS"</span><span class="code-bracket">]</span><br>
+              <span class="code-var">containers</span> <span class="code-op">=</span> <span class="code-bracket">[</span><span class="code-string">"Docker"</span><span class="code-bracket">,</span> <span class="code-string">"Kubernetes"</span><span class="code-bracket">,</span> <span class="code-string">"ECS"</span><span class="code-bracket">]</span><br>
+              <span class="code-var">iac_cicd</span> <span class="code-op">=</span> <span class="code-bracket">[</span><span class="code-string">"Terraform"</span><span class="code-bracket">,</span> <span class="code-string">"Jenkins"</span><span class="code-bracket">,</span> <span class="code-string">"GitHub Actions"</span><span class="code-bracket">]</span><br>
+              <span class="code-var">monitoring</span> <span class="code-op">=</span> <span class="code-bracket">[</span><span class="code-string">"CloudWatch"</span><span class="code-bracket">,</span> <span class="code-string">"Prometheus"</span><span class="code-bracket">,</span> <span class="code-string">"Grafana"</span><span class="code-bracket">]</span><br>
+              <span class="code-var">backend</span> <span class="code-op">=</span> <span class="code-bracket">[</span><span class="code-string">"Python"</span><span class="code-bracket">,</span> <span class="code-string">"Django REST"</span><span class="code-bracket">,</span> <span class="code-string">"React.js"</span><span class="code-bracket">]</span><br>
+              <span class="code-var">experience</span> <span class="code-op">=</span> <span class="code-string">"AWS DevOps + Python + Freelance"</span><br>
+              <span class="code-var">status</span> <span class="code-op">=</span> <span class="code-status-val">"Ready to Deploy"</span>
+            </p>
+            <p style="margin-top: 10px;"><span class="code-comment"># Execution State:</span></p>
+            <p><span class="code-keyword">&gt;</span> <span style="font-weight: 600; color: #0f172a;">terraform plan: <span style="color: #059669;">0 to destroy</span>, 100% automated</span></p>
+          </div>
+
+          <div class="terminal-footer-metrics">
+            <div class="terminal-metric-item">
+              <span class="terminal-metric-label">CloudWatch SLA</span>
+              <span class="terminal-metric-val tabular" style="color: #0284c7;">99.9% Uptime</span>
+            </div>
+            <div class="terminal-metric-item">
+              <span class="terminal-metric-label">Jenkins Build</span>
+              <span class="terminal-metric-val tabular" style="color: #059669;">Passed (38s)</span>
+            </div>
+            <div class="terminal-metric-item">
+              <span class="terminal-metric-label">Kubernetes</span>
+              <span class="terminal-metric-val tabular" style="color: var(--primary-red);">12/12 Pods Active</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Badge: Bottom Right -->
+        <div class="floating-badge badge-bottom">
+          <div class="floating-icon-box">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <div class="floating-text-box">
+            <h5>Jenkins Pipeline Passed</h5>
+            <p>Docker build &bull; K8s deployed</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Scroll Down Text Indicator (Centered at hero bottom) -->
+    <div class="scroll-indicator-wrap">
+      <span>Scroll Down</span>
+      <i class="fa-solid fa-arrow-down"></i>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Skills Section (Cards with Red Progress Bars - Exact Match)
+       ========================================================================== -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="skills-header-row reveal-on-scroll">
+        <div>
+          <span class="section-tag">MY SKILLS &amp; STACK</span>
+          <h2 class="section-title">The periodic table of my stack.</h2>
+          <p class="section-desc">
+            19 elements I engineer with, grouped by what they do. Click any element to see where it shows up in my cloud deployments and production builds.
+          </p>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+          <!-- View Switcher (Periodic Table vs Cards View) -->
+          <div class="stack-view-switcher" role="group" aria-label="Stack View Mode">
+            <button type="button" class="stack-view-btn active" id="viewPtableBtn">
+              <i class="fa-solid fa-flask"></i> Periodic Table
+            </button>
+            <button type="button" class="stack-view-btn" id="viewCardsBtn">
+              <i class="fa-solid fa-chart-simple"></i> Cards View
+            </button>
+          </div>
+          <a href="#projects" class="btn btn-secondary btn-sm">
+            Explore Projects <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Core AWS DevOps Banner -->
+      <div class="aws-devops-banner reveal-on-scroll">
+        <div class="aws-banner-content">
+          <div class="aws-badge-icon">
+            <i class="fa-brands fa-aws"></i>
+          </div>
+          <div class="aws-banner-text">
+            <h4>Primary Core Competency: AWS Cloud &amp; DevOps Engineering</h4>
+            <p>Automating infrastructure with Terraform &amp; Ansible, building CI/CD in Jenkins, managing containers via Docker &amp; Kubernetes, and monitoring telemetry with AWS CloudWatch, Prometheus &amp; Grafana.</p>
+          </div>
+        </div>
+        <div class="badge-pill">
+          <i class="fa-solid fa-shield-halved"></i> Production Ready
+        </div>
+      </div>
+
+      <!-- ====================================================================
+           VIEW 1: The Periodic Table of My Stack (Varun Sood Portfolio Style)
+           ==================================================================== -->
+      <div id="stackPtableView" class="reveal-on-scroll">
+        <!-- Category Filter Chips -->
+        <div class="ptable-cats" id="ptableCats" role="group" aria-label="Filter by group"></div>
+
+        <!-- Periodic Table Lattice Grid -->
+        <div class="ptable-wrap">
+          <div class="ptable" id="ptableContainer"></div>
+        </div>
+
+        <!-- Dynamic Element Detail Drawer -->
+        <div id="ptableDetail"></div>
+
+        <!-- Continuous Tech Marquee Telemetry Ticker -->
+        <div class="stack-marquee-wrap" aria-label="Technology Marquee">
+          <div class="stack-marquee-track" id="stackMarqueeTrack"></div>
+        </div>
+      </div>
+
+      <!-- ====================================================================
+           VIEW 2: Classic Proficiency Cards View (Toggleable)
+           ==================================================================== -->
+      <div id="stackCardsView" style="display: none;">
+        <!-- Category Filter Tabs -->
+        <div class="skill-tabs">
+          <button type="button" class="skill-tab-btn active" data-filter="all">All Technologies</button>
+          <button type="button" class="skill-tab-btn" data-filter="devops">AWS &amp; DevOps (Primary)</button>
+          <button type="button" class="skill-tab-btn" data-filter="backend">Backend &amp; Python</button>
+          <button type="button" class="skill-tab-btn" data-filter="web">Web &amp; Databases</button>
+        </div>
+
+        <!-- Skills 4-Column Grid (Exact layout from reference) -->
+        <div class="skills-grid" id="skillsGrid">
+
+        <!-- 1. AWS Cloud -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-aws" style="color: #ff9900;"></i>
+              </div>
+              <div>
+                <div class="skill-name">AWS Cloud</div>
+                <div class="skill-subtext">EC2, S3, VPC, IAM</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">95%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="95%"></div>
+          </div>
+        </div>
+
+        <!-- 2. Docker -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-docker" style="color: #0db7ed;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Docker</div>
+                <div class="skill-subtext">Containers &amp; Compose</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">94%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="94%"></div>
+          </div>
+        </div>
+
+        <!-- 3. Kubernetes -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-dharmachakra" style="color: #326ce5;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Kubernetes</div>
+                <div class="skill-subtext">Cluster Orchestration</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">88%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- 4. Terraform -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-cubes" style="color: #844fba;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Terraform</div>
+                <div class="skill-subtext">Infrastructure as Code</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">88%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- 5. Jenkins -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-jenkins" style="color: #d33833;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Jenkins</div>
+                <div class="skill-subtext">CI/CD Pipelines</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">90%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- 6. Ansible -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-network-wired" style="color: #ee0000;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Ansible</div>
+                <div class="skill-subtext">Config Playbooks</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">85%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="85%"></div>
+          </div>
+        </div>
+
+        <!-- 7. AWS CloudWatch -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-gauge-high" style="color: #ff9900;"></i>
+              </div>
+              <div>
+                <div class="skill-name">AWS CloudWatch</div>
+                <div class="skill-subtext">Metrics, Logs &amp; Alarms</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">92%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <!-- 8. Prometheus -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-chart-line" style="color: #e6522c;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Prometheus</div>
+                <div class="skill-subtext">Scraping &amp; Alerts</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">88%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- 9. Grafana -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-chart-pie" style="color: #f46800;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Grafana</div>
+                <div class="skill-subtext">Telemetry Dashboards</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">90%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- 10. Python -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="backend">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-python" style="color: #3776ab;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Python</div>
+                <div class="skill-subtext">Scripting &amp; Automation</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">92%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <!-- 11. Django & REST -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="backend">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-server" style="color: #44b78b;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Django &amp; REST</div>
+                <div class="skill-subtext">APIs &amp; Web Apps</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">90%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- 12. Git & GitHub -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="backend" data-secondary-category="devops">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-git-alt" style="color: #f05032;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Git &amp; GitHub</div>
+                <div class="skill-subtext">Version Control</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">94%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="94%"></div>
+          </div>
+        </div>
+
+        <!-- 13. MySQL -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="web">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-database" style="color: #00758f;"></i>
+              </div>
+              <div>
+                <div class="skill-name">MySQL</div>
+                <div class="skill-subtext">Relational SQL DB</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">88%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- 14. WordPress -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="web">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-wordpress" style="color: #21759b;"></i>
+              </div>
+              <div>
+                <div class="skill-name">WordPress</div>
+                <div class="skill-subtext">CMS &amp; Custom Themes</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">92%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <!-- 15. Flutter -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="web">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-solid fa-mobile-screen-button" style="color: #02569b;"></i>
+              </div>
+              <div>
+                <div class="skill-name">Flutter</div>
+                <div class="skill-subtext">Cross-Platform UI</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">88%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- 16. HTML5 & CSS3 -->
+        <div class="skill-card spotlight-card reveal-on-scroll" data-category="web">
+          <div class="skill-card-top">
+            <div class="skill-identity">
+              <div class="skill-icon-wrap">
+                <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+              </div>
+              <div>
+                <div class="skill-name">HTML5 &amp; CSS3</div>
+                <div class="skill-subtext">Responsive Layouts</div>
+              </div>
+            </div>
+            <div class="skill-percentage tabular">95%</div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="95%"></div>
+          </div>
+        </div>
+
+      </div>
+      <!-- End of stackCardsView -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About Section (Mohsin Zahoor Style: Rounded Frame + Red Polygon + Stats)
+       ========================================================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      
+      <div class="about-grid">
+        
+        <!-- About Left: Geometric Framing & Floating Stat (No Human Photo) -->
+        <div class="about-visual-col reveal-on-scroll">
+          
+          <!-- Decorative 5x4 Dot Matrix Pattern -->
+          <div class="dot-grid-pattern"></div>
+
+          <!-- Handwritten Script Annotation -->
+          <div class="about-script-annotation">
+            <span class="script-text">Creative Problem<br>Solver</span>
+            <svg viewBox="0 0 45 45">
+              <path d="M 5 10 Q 20 28 32 30" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M 24 30 L 32 30 L 30 22" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <!-- Frame Container with Red Polygon Behind -->
+          <div class="about-frame-container">
+            <div class="about-red-polygon-accent"></div>
+            
+            <!-- Central DevOps Architecture Box -->
+            <div class="about-visual-card">
+              <div class="about-visual-card-header">
+                <div class="about-visual-avatar-box">
+                  <i class="fa-solid fa-server"></i>
+                </div>
+                <div>
+                  <h4 style="font-size: 0.95rem; font-weight: 700;">Infrastructure Stack</h4>
+                  <span style="font-size: 0.72rem; color: var(--primary-red); font-weight: 600;">AWS &bull; Docker &bull; K8s</span>
+                </div>
+              </div>
+              <div class="about-visual-card-body">
+                <p><strong>Cloud Architecture:</strong> Fully automated provisioning on AWS with Terraform, Ansible configuration management, Jenkins CI/CD pipeline automation, and live telemetry via Prometheus &amp; Grafana.</p>
+                <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                  <span class="timeline-tag">AWS Cloud</span>
+                  <span class="timeline-tag">CI/CD</span>
+                  <span class="timeline-tag">Python</span>
+                  <span class="timeline-tag">WordPress</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Experience Pill (Matches 3+ Years in Image) -->
+          <div class="floating-stat-pill">
+            <div class="stat-pill-icon">
+              <i class="fa-regular fa-calendar-check"></i>
+            </div>
+            <div>
+              <div class="stat-pill-num tabular">4+</div>
+              <div class="stat-pill-label">Projects Completed (WordPress &amp; Flutter)</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- About Right: Content & Stats -->
+        <div class="about-content reveal-on-scroll">
+          <span class="section-tag">ABOUT ME</span>
+          <h2 class="section-title">
+            I'm Rahul Remanan<br>
+            <span class="highlight-red">DevOps Engineer &amp; Python Developer</span>
+          </h2>
+
+          <p class="about-bio">
+            I am an <strong>AWS DevOps Engineer Intern &amp; B.Tech Computer Science graduate</strong> with <strong>2 years of freelance web development experience</strong> and full-stack Python development internship experience. Currently working at <strong>Cokonet Academy</strong>, I combine a development background in Python, Django, and React.js with cloud infrastructure, CI/CD, and automation expertise to build reliable deployments.
+          </p>
+
+          <div class="about-bullets">
+            <div class="about-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span><strong>AWS Cloud &amp; DevOps:</strong> Proficient in AWS (EC2, S3, IAM, VPC, RDS, ECS Fargate, ECR, CloudWatch), Docker, Kubernetes (Minikube), Terraform, Jenkins, and GitHub Actions.</span>
+            </div>
+            <div class="about-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span><strong>DevOps Internship &amp; Automation:</strong> AWS DevOps Engineer Intern at Cokonet Academy automating VPC provisioning, Docker container builds, Jenkins CI/CD, and cloud monitoring.</span>
+            </div>
+            <div class="about-bullet-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span><strong>Python Full-Stack &amp; Freelance:</strong> Full Stack Python Development Intern (Dec 2024 &ndash; Aug 2025) &amp; Freelance Web Developer (Aug 2024 &ndash; Present) delivering WordPress &amp; web systems.</span>
+            </div>
+          </div>
+
+          <!-- Stats Row (Matches 3+ Years, 50+ Projects, 30+ Happy Clients in Image) -->
+          <div class="about-stats-row">
+            <div class="about-stat-item">
+              <div class="about-stat-number tabular">2<span>+</span></div>
+              <div class="about-stat-label">Years Dev &amp; Cloud Experience</div>
+            </div>
+            <div class="about-stat-item">
+              <div class="about-stat-number tabular">4<span>+</span></div>
+              <div class="about-stat-label">Projects Completed</div>
+            </div>
+            <div class="about-stat-item">
+              <div class="about-stat-number tabular">100<span>%</span></div>
+              <div class="about-stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+
+          <!-- Action Button -->
+          <div>
+            <a href="#contact" class="btn btn-primary open-contact-modal">
+              Let's Work Together <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Experience & Career Timeline Block -->
+      <div class="experience-block spotlight-card reveal-on-scroll">
+        <div class="experience-block-header">
+          <div>
+            <span class="section-tag">CAREER BACKGROUND</span>
+            <h3 style="font-size: 1.35rem; font-weight: 700;">Professional Experience &amp; Education</h3>
+          </div>
+          <a href="assets/Rahul_T_Remanan_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            <i class="fa-solid fa-file-lines"></i> Open Full Resume
+          </a>
+        </div>
+
+        <div class="experience-timeline">
+          
+          <!-- Experience 1: AWS DevOps Engineer Intern (Jul 2026 - Present) -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-title">Cokonet Academy &ndash; Thiruvananthapuram, Kerala, India</span>
+                <span class="timeline-role">&bull; AWS DevOps Engineer Intern</span>
+              </div>
+              <span class="timeline-date">Jul 2026 &ndash; Present &bull; 6 mos</span>
+            </div>
+            <p class="timeline-desc">
+              Working as an AWS DevOps Engineer Intern focused on provisioning scalable AWS infrastructure (EC2, S3, IAM, VPC, RDS, ECS Fargate, ECR, CloudWatch), Linux server administration, and version control with Git &amp; GitHub. Built automated CI/CD workflows with Jenkins and GitHub Actions, containerized applications using Docker and Kubernetes (Minikube), and automated infrastructure provisioning with Terraform and monitoring tools.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">AWS Cloud</span>
+              <span class="timeline-tag">Docker &amp; Kubernetes</span>
+              <span class="timeline-tag">Terraform</span>
+              <span class="timeline-tag">Jenkins</span>
+              <span class="timeline-tag">GitHub Actions</span>
+              <span class="timeline-tag">Linux</span>
+            </div>
+          </div>
+
+          <!-- Experience 2: Freelance Web Developer (Aug 2024 - Present) -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-title">Freelance Web Developer &ndash; Self-Employed, Kerala</span>
+                <span class="timeline-role">&bull; Independent Web Developer</span>
+              </div>
+              <span class="timeline-date">Aug 2024 &ndash; Present</span>
+            </div>
+            <p class="timeline-desc">
+              Delivered websites and web applications for multiple clients over 2 years, managing timelines and requirements independently. Built and maintained corporate platforms including <strong>Atomplus Technologies Pvt Ltd</strong> (atomplus.in) and <strong>BIMLANE</strong> (bimlane.com), handling site deployment, updates, and ongoing maintenance with project documentation.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">WordPress</span>
+              <span class="timeline-tag">HTML5</span>
+              <span class="timeline-tag">CSS3</span>
+              <span class="timeline-tag">JavaScript</span>
+              <span class="timeline-tag">Git</span>
+              <span class="timeline-tag">Site Deployment</span>
+            </div>
+          </div>
+
+          <!-- Experience 3: Full Stack Python Development Intern (Dec 2024 - Aug 2025) -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-title">Kompetenzen Technologies &ndash; Vyttila, Ernakulam</span>
+                <span class="timeline-role">&bull; Full Stack Python Development Intern</span>
+              </div>
+              <span class="timeline-date">Dec 2024 &ndash; Aug 2025</span>
+            </div>
+            <p class="timeline-desc">
+              Developed full-stack applications using Python, Django, and React.js. Built and integrated RESTful APIs using Django REST Framework, and worked on backend development, MySQL database integration, and API connectivity.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Python</span>
+              <span class="timeline-tag">Django</span>
+              <span class="timeline-tag">Django REST Framework</span>
+              <span class="timeline-tag">React.js</span>
+              <span class="timeline-tag">MySQL</span>
+              <span class="timeline-tag">Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <!-- Education 1: B.Tech -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-title">Sree Buddha College of Engineering, Pathanamthitta</span>
+                <span class="timeline-role">&bull; Bachelor of Technology in Computer Science (GPA: 6.21/10.0)</span>
+              </div>
+              <span class="timeline-date">2019 &ndash; 2023</span>
+            </div>
+            <p class="timeline-desc">
+              Coursework: Computer Architecture, Operating Systems, Database Management Systems, Computer Networks, Software Engineering, and Data Structures &amp; Algorithms.
+            </p>
+          </div>
+
+          <!-- Education 2: Higher Secondary -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-title">S.N.V Higher Secondary School, Pathanamthitta</span>
+                <span class="timeline-role">&bull; Higher Secondary Education</span>
+              </div>
+              <span class="timeline-date">2017 &ndash; 2019</span>
+            </div>
+            <p class="timeline-desc">
+              Completed Higher Secondary Education in Pathanamthitta, Kerala.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Featured Projects Section (Mohsin Zahoor Style: Cards with Red Circle Arrow)
+       ========================================================================== -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      
+      <!-- Section Header -->
+      <div class="projects-header-row reveal-on-scroll">
+        <div>
+          <span class="section-tag">MY PORTFOLIO</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">
+            A collection of AWS cloud deployments, automated CI/CD pipelines, Python web applications, and live client platforms.
+          </p>
+        </div>
+        <div>
+          <a href="https://github.com/RahulRemanan2001" target="_blank" rel="noopener noreferrer" class="view-all-link">
+            View All Projects <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Projects Grid (3 Columns) -->
+      <div class="projects-grid">
+
+        <!-- Project 01: Employee Management Portal – Automated CI/CD Deployment -->
+        <div class="project-card spotlight-card reveal-on-scroll">
+          <div class="project-preview-box">
+            <span class="project-number">01</span>
+            <div class="preview-mock-ui">
+              <div class="mock-ui-header">
+                <span class="mock-ui-title"><i class="fa-brands fa-jenkins"></i> Jenkins &bull; Docker &bull; K8s</span>
+                <span style="color: #10b981; font-size: 0.65rem;"><i class="fa-solid fa-check"></i> 2 Replicas</span>
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-line red"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+              </div>
+              <div class="mock-badge-cluster">
+                <span class="mock-mini-pill">Jenkins</span>
+                <span class="mock-mini-pill">Docker</span>
+                <span class="mock-mini-pill">Amazon ECR</span>
+                <span class="mock-mini-pill">Minikube</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div class="project-category-tag">CI/CD &amp; Kubernetes</div>
+            <h3 class="project-title">Employee Management Portal &ndash; Automated CI/CD Deployment</h3>
+            <p class="project-desc">
+              Automated CI/CD pipeline using Jenkins, GitHub Webhooks, and Docker/Nginx images pushed to Amazon ECR. Deployed two Kubernetes (Minikube) replicas via NodePort Services with AWS IAM roles and EC2 Security Groups.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Jenkins</span>
+              <span class="project-tag">Docker &amp; Nginx</span>
+              <span class="project-tag">Amazon ECR</span>
+              <span class="project-tag">Kubernetes</span>
+              <span class="project-tag">AWS IAM</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-status-label">GitHub Repository</span>
+              <a href="https://github.com/RahulRemanan2001/employee-management-portal-jenkins" target="_blank" rel="noopener noreferrer" class="circle-arrow-btn" title="View Project on GitHub">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 02: AWS Static Website Hosting -->
+        <div class="project-card spotlight-card reveal-on-scroll">
+          <div class="project-preview-box">
+            <span class="project-number">02</span>
+            <div class="preview-mock-ui">
+              <div class="mock-ui-header">
+                <span class="mock-ui-title"><i class="fa-brands fa-aws"></i> S3 &bull; CloudFront &bull; Route 53</span>
+                <span style="color: #38bdf8; font-size: 0.65rem;">HTTPS / TLS</span>
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-line red"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+              </div>
+              <div class="mock-badge-cluster">
+                <span class="mock-mini-pill">Amazon S3</span>
+                <span class="mock-mini-pill">CloudFront</span>
+                <span class="mock-mini-pill">Route 53</span>
+                <span class="mock-mini-pill">ACM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div class="project-category-tag">Cloud Infrastructure &amp; Security</div>
+            <h3 class="project-title">AWS Static Website Hosting</h3>
+            <p class="project-desc">
+              Hosted a static website on Amazon S3 with CloudFront CDN delivery and Route 53 DNS routing. Secured traffic with AWS Certificate Manager (ACM) SSL/TLS certificates, HTTP-to-HTTPS redirection, and AWS IAM permissions.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Amazon S3</span>
+              <span class="project-tag">CloudFront</span>
+              <span class="project-tag">Route 53</span>
+              <span class="project-tag">ACM SSL/TLS</span>
+              <span class="project-tag">AWS IAM</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-status-label">GitHub Repository</span>
+              <a href="https://github.com/RahulRemanan2001/aws-static-website-hosting/tree/main/aws-static-website-hosting" target="_blank" rel="noopener noreferrer" class="circle-arrow-btn" title="View Project on GitHub">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 03: AWS Serverless Three-Tier Student Management Application -->
+        <div class="project-card spotlight-card reveal-on-scroll">
+          <div class="project-preview-box">
+            <span class="project-number">03</span>
+            <div class="preview-mock-ui">
+              <div class="mock-ui-header">
+                <span class="mock-ui-title"><i class="fa-brands fa-aws"></i> Serverless 3-Tier App</span>
+                <span style="color: #10b981; font-size: 0.65rem;"><i class="fa-solid fa-check"></i> OAC + HTTPS</span>
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-line red"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-line short"></div>
+              </div>
+              <div class="mock-badge-cluster">
+                <span class="mock-mini-pill">Lambda</span>
+                <span class="mock-mini-pill">API Gateway</span>
+                <span class="mock-mini-pill">DynamoDB</span>
+                <span class="mock-mini-pill">CloudFront</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div class="project-category-tag">Serverless Cloud Architecture</div>
+            <h3 class="project-title">AWS Serverless Three-Tier Student Management Application</h3>
+            <p class="project-desc">
+              Built a serverless three-tier CRUD app with Python 3.12, AWS Lambda, API Gateway HTTP APIs, and Amazon DynamoDB. Secured static delivery via S3 Block Public Access, CloudFront OAC, HTTPS, and IAM roles.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">AWS Lambda</span>
+              <span class="project-tag">API Gateway</span>
+              <span class="project-tag">DynamoDB</span>
+              <span class="project-tag">S3 &amp; CloudFront</span>
+              <span class="project-tag">Python 3.12</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-status-label">GitHub Repository</span>
+              <a href="https://github.com/RahulRemanan2001/aws-serverless-student-management/tree/main/aws-serverless-student-management" target="_blank" rel="noopener noreferrer" class="circle-arrow-btn" title="AWS Serverless Student Management Repository">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 04: Atomplus Technologies (Freelance) -->
+        <div class="project-card spotlight-card reveal-on-scroll">
+          <div class="project-preview-box">
+            <span class="project-number">04</span>
+            <div class="preview-mock-ui">
+              <div class="mock-ui-header">
+                <span class="mock-ui-title"><i class="fa-solid fa-leaf"></i> Atomplus Technologies</span>
+                <span style="color: #10b981; font-size: 0.65rem;">Live Platform</span>
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-line red"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+              </div>
+              <div class="mock-badge-cluster">
+                <span class="mock-mini-pill">WordPress</span>
+                <span class="mock-mini-pill">Responsive</span>
+                <span class="mock-mini-pill">SEO</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div class="project-category-tag">Corporate Website</div>
+            <h3 class="project-title">Atomplus Technologies Corporate Website</h3>
+            <p class="project-desc">
+              Freelance production website developed and maintained for Atomplus Technologies Pvt Ltd. Showcases industrial biogas purification solutions with optimized responsive layout, rapid load speeds, and technical documentation updates.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">WordPress</span>
+              <span class="project-tag">Freelance (Aug 2024 &ndash; Present)</span>
+              <span class="project-tag">Client Project</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-status-label">atomplus.in</span>
+              <a href="https://atomplus.in/" target="_blank" rel="noopener noreferrer" class="circle-arrow-btn" title="Visit Live Site">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 05: Bimlane (Freelance) -->
+        <div class="project-card spotlight-card reveal-on-scroll">
+          <div class="project-preview-box">
+            <span class="project-number">05</span>
+            <div class="preview-mock-ui">
+              <div class="mock-ui-header">
+                <span class="mock-ui-title"><i class="fa-solid fa-building"></i> BIMLANE Engineering</span>
+                <span style="color: #10b981; font-size: 0.65rem;">Live Platform</span>
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-line red"></div>
+                <div class="mock-line medium"></div>
+                <div class="mock-line short"></div>
+              </div>
+              <div class="mock-badge-cluster">
+                <span class="mock-mini-pill">WordPress</span>
+                <span class="mock-mini-pill">BIM / MEP</span>
+                <span class="mock-mini-pill">Custom CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <div class="project-category-tag">Engineering Portal</div>
+            <h3 class="project-title">BIMLANE Engineering Solutions Platform</h3>
+            <p class="project-desc">
+              Freelance engineering website designed and built for BIMLANE to highlight BIM modeling, MEP engineering, and clash detection services. Includes customized service sections and optimized client engagement funnels.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">WordPress</span>
+              <span class="project-tag">Freelance (Aug 2024 &ndash; Present)</span>
+              <span class="project-tag">Client Project</span>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-status-label">bimlane.com</span>
+              <a href="https://bimlane.com/" target="_blank" rel="noopener noreferrer" class="circle-arrow-btn" title="Visit Live Site">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Bottom CTA Banner ("Got a Project in Mind?" - Exact Match to Reference Image)
+       ========================================================================== -->
+  <section class="cta-banner-section" id="contact">
+    <div class="container">
+      
+      <div class="cta-banner-card reveal-on-scroll">
+        <!-- Fluid Organic Red Accent Blobs in corners -->
+        <div class="cta-blob-left"></div>
+        <div class="cta-blob-right"></div>
+
+        <div class="cta-banner-content">
+          <span class="section-tag">LET'S TALK</span>
+          <h2 class="cta-banner-title">Got a Project in Mind?</h2>
+          <p class="cta-banner-desc">
+            I'm always open to discussing new opportunities, AWS cloud migrations, CI/CD automation pipelines, Python backend engineering, or freelance web development projects.
+          </p>
+        </div>
+
+        <div class="cta-banner-action">
+          <button type="button" class="btn btn-primary open-contact-modal" style="padding: 16px 36px; font-size: 1.05rem;">
+            Contact Me <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Direct Reach & Testimonial Section
+       ========================================================================== -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-layout-grid">
+        
+        <!-- Left: Direct Reach Details -->
+        <div class="contact-info-card spotlight-card reveal-on-scroll">
+          <span class="section-tag">DIRECT CONNECT</span>
+          <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Let's Build Something Together</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+            Feel free to reach out via direct phone call, email, or explore my code repositories on GitHub.
+          </p>
+
+          <div class="contact-direct-items">
+            <!-- Email -->
+            <div class="contact-direct-line">
+              <a href="mailto:rahulremanan246@gmail.com">
+                <i class="fa-regular fa-envelope" style="color: var(--primary-red);"></i> rahulremanan246@gmail.com
+              </a>
+              <button type="button" class="copy-mini-btn copy-trigger" data-copy="rahulremanan246@gmail.com" title="Copy Email" aria-label="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-direct-line">
+              <a href="tel:+918089893014">
+                <i class="fa-solid fa-phone" style="color: var(--primary-red);"></i> +91 8089893014
+              </a>
+              <button type="button" class="copy-mini-btn copy-trigger" data-copy="+918089893014" title="Copy Phone Number" aria-label="Copy Phone Number">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-direct-line">
+              <span style="display: flex; align-items: center; gap: 10px; color: var(--text-primary); font-weight: 600;">
+                <i class="fa-solid fa-location-dot" style="color: var(--primary-red);"></i> Pathanamthitta, Kerala, India
+              </span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; margin-top: 24px;">
+            <a href="assets/Rahul_T_Remanan_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+              <i class="fa-solid fa-file-pdf"></i> View &amp; Print Resume
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Internship Endorsement Quote -->
+        <div class="testimonial-card-quote spotlight-card reveal-on-scroll">
+          <div>
+            <div class="quote-icon-mark">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <p class="quote-text">
+              "Rahul has proven to be sincere, responsible, and technically sound in his duties during his internship in Full Stack Python Development. He demonstrates strong problem-solving and deployment abilities."
+            </p>
+          </div>
+
+          <div class="quote-author">
+            <div class="quote-avatar">SK</div>
+            <div class="quote-info">
+              <h5>Santhosh Kumar S L</h5>
+              <p>CEO, Kompetenzen Technologies OPC Pvt. Ltd.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Footer (Exact Match to Reference Style)
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <div class="footer-top-row">
+        <!-- Logo -->
+        <a href="#home" class="nav-brand">
+          <div class="brand-monogram">RR</div>
+          <div class="brand-text-wrap">
+            <span class="brand-name">Rahul Remanan</span>
+            <span class="brand-role">DevOps Engineer</span>
+          </div>
+        </a>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#projects" class="footer-link">Portfolio</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="hero-social-row">
+          <a href="https://github.com/RahulRemanan2001" target="_blank" rel="noopener noreferrer" class="social-circle-link" title="GitHub Profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/rahul-t-remanan-26705835a/" target="_blank" rel="noopener noreferrer" class="social-circle-link" title="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:rahulremanan246@gmail.com" class="social-circle-link" title="Send Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+          <a href="tel:+918089893014" class="social-circle-link" title="Call Phone">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>
+          &copy; 2026 Rahul Remanan. All rights reserved.
+        </div>
+        <div>
+          Designed with <span style="color: var(--primary-red);">&hearts;</span> for resilient cloud architecture.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Contact Form Modal
+       ========================================================================== -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal-container">
+      <button type="button" class="modal-close-btn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <span class="section-tag">SEND A MESSAGE</span>
+      <h3 class="modal-title">Get in Touch with Rahul</h3>
+      <p class="modal-subtitle">Have an opportunity, cloud project, or question? Send a note directly to my inbox.</p>
+
+      <form id="portfolioContactForm">
+        <div class="form-group">
+          <label class="form-label" for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="name" class="form-control" placeholder="e.g. Alex Johnson" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="senderEmail">Email Address</label>
+          <input type="email" id="senderEmail" name="email" class="form-control" placeholder="e.g. alex@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="senderSubject">Subject</label>
+          <input type="text" id="senderSubject" name="subject" class="form-control" placeholder="e.g. DevOps Engineer Opportunity / Project Inquiry" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="senderMessage">Message</label>
+          <textarea id="senderMessage" name="message" class="form-control" rows="4" placeholder="Hello Rahul, I would like to discuss..." required></textarea>
+        </div>
+
+        <div id="contactFormStatus" class="form-status-msg" role="status" aria-live="polite"></div>
+
+        <div style="display: flex; gap: 12px; justify-content: flex-end; margin-top: 20px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-secondary modal-close-btn-alt">Cancel</button>
+          <button type="submit" id="contactSubmitBtn" class="btn btn-primary">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Box -->
+  <div class="toast-notice" id="toastNotice">
+    <i class="fa-solid fa-circle-check" style="color: var(--primary-red);"></i>
+    <span id="toastMessage">Text copied to clipboard!</span>
+  </div>
+
+  <!-- Interactive Background Animation Engine (Varun Sood Field & Particle Grid) -->
+  <script src="js/bg-field.js"></script>
+
+  <!-- The Periodic Table of My Stack (Varun Sood Style Interactive Stack Engine) -->
+  <script src="js/stack-ptable.js"></script>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
